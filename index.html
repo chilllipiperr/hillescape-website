@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mist & Muse | Couple's Hill Escape</title>
+    <meta name="description"
+        content="Discover your next romantic hill escape together. Curated destinations for couples across Indian hill stations.">
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Playfair+Display:wght@700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <a href="#" class="logo">
+            <div class="logo-icon">M</div>
+            <span>Mist & Muse</span>
+        </a>
+        <nav>
+            <button class="btn btn-primary" onclick="invitePartner()">Invite Partner</button>
+        </nav>
+    </header>
+
+    <div id="togetherBanner" class="together-banner">
+        You’re exploring together ❤️
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <h1>Where Hills Whisper...</h1>
+        <p>A curated collection of romantic escapes across India's most stunning hill stations. Designed exclusively for
+            couples.</p>
+        <a href="#roll" class="btn btn-primary">Roll Our Escape</a>
+    </section>
+
+    <!-- Roll The Dice Feature -->
+    <section id="roll" class="roll-section">
+        <h2>Roll the Dice</h2>
+        <p>Can't decide? Let fate choose your next romantic getaway.</p>
+        <div class="dice-container">
+            <div id="dice" class="dice">⚂</div>
+        </div>
+    </section>
+
+    <!-- Mood Selector -->
+    <section class="roll-section" style="background: var(--light);">
+        <h2>Filter Your Mood</h2>
+        <div class="mood-selector">
+            <button class="mood-btn" data-mood="romantic">Romantic</button>
+            <button class="mood-btn" data-mood="adventurous">Adventurous</button>
+            <button class="mood-btn" data-mood="peaceful">Peaceful</button>
+            <button class="mood-btn" data-mood="cafe-vibes">Café Vibes</button>
+            <button class="mood-btn" data-mood="budget">Budget Friendly</button>
+        </div>
+    </section>
+
+    <!-- Horizontal Landscape Scroll -->
+    <section class="explore-section" style="padding: 40px 0;">
+        <div class="landscape-scroll">
+            <!-- Cards will be injected by JS -->
+        </div>
+    </section>
+
+    <!-- Explore Together -->
+    <section class="explore-toggle-container">
+        <span>Explore Together</span>
+        <label class="switch">
+            <input type="checkbox" id="togetherToggle">
+            <span class="slider"></span>
+        </label>
+        <button class="btn" style="border: 1px solid var(--primary); color: var(--primary);"
+            onclick="shareWhatsApp()">Share on WhatsApp</button>
+    </section>
+
+    <!-- Google Map Section -->
+    <section class="map-section">
+        <h2>Find Your Hill Escape</h2>
+        <p style="margin-bottom: 30px;">Explore all our curated locations on the map.</p>
+        <div id="map-container">
+            <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15000000!2d78.9629!3d22.5937!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x30635ff06b92b391%3A0xa036b0008500!2sIndia!5e0!3m2!1sen!2sin!4v1626621341517!5m2!1sen!2sin"
+                width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy">
+            </iframe>
+        </div>
+        <div style="margin-top: 20px; display: flex; gap: 10px; flex-wrap: wrap;">
+            <span class="card-tag" style="background: #eee; padding: 5px 10px; border-radius: 5px;">📍 Manali</span>
+            <span class="card-tag" style="background: #eee; padding: 5px 10px; border-radius: 5px;">📍 Shimla</span>
+            <span class="card-tag" style="background: #eee; padding: 5px 10px; border-radius: 5px;">📍 Munnar</span>
+            <span class="card-tag" style="background: #eee; padding: 5px 10px; border-radius: 5px;">📍 Auli</span>
+            <span class="card-tag" style="background: #eee; padding: 5px 10px; border-radius: 5px;">📍 Darjeeling</span>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="roll-section">
+        <div style="max-width: 800px; margin: 0 auto;">
+            <h2>Our Story</h2>
+            <p>Mist & Muse was born out of a simple desire: to make couple travel effortless and enchanting. We believe
+                the best memories are made when the path is simple and the destination is magical. From the misty peaks
+                of the Himalayas to the lush green valleys of the Nilgiris, we bring you the most romantic spots in
+                India.</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-column">
+            <a href="#" class="logo" style="color: white;">
+                <div class="logo-icon">M</div>
+                <span>Mist & Muse</span>
+            </a>
+            <p style="margin-top: 20px; opacity: 0.7;">Escape the ordinary, together.</p>
+        </div>
+        <div class="footer-column">
+            <h4>Destinations</h4>
+            <ul class="footer-links">
+                <li>Manali</li>
+                <li>Shimla</li>
+                <li>Munnar</li>
+                <li>Ooty</li>
+            </ul>
+        </div>
+        <div class="footer-column">
+            <h4>Quick Links</h4>
+            <ul class="footer-links">
+                <li>Privacy Policy</li>
+                <li>Terms of Service</li>
+                <li>Support</li>
+            </ul>
+        </div>
+    </footer>
+
+    <!-- Destination Modal -->
+    <div id="destinationModal" class="modal">
+        <span class="modal-close">&times;</span>
+        <div id="modalContent" class="modal-content">
+            <!-- Content will be injected by JS -->
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
